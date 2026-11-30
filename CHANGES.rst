@@ -7,6 +7,10 @@
 Changes
 =======
 
+Version v0.7.4 (released 2026-11-30)
+
+- Handle GitHub repository access errors gracefully during sync
+
 Version v0.7.3 (released 2026-11-27)
 
 - fix(tasks): set release to failed on error
