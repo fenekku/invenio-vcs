@@ -7,6 +7,14 @@
 Changes
 =======
 
+Version v0.7.5 (released 2026-12-16)
+
+- fix(templates): fix crash when rendering releases
+- fix(oauth): surface AlreadyLinkedError on account setup
+- fix(github): handle GitHub errors when creating webhooks
+- fix(views): fix decorator order
+- fix(views): correct decorator order so error handling isn't bypassed
+
 Version v0.7.4 (released 2026-11-30)
 
 - Handle GitHub repository access errors gracefully during sync
